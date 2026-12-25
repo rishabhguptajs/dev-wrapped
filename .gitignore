@@ -1,0 +1,7 @@
+__pycache__/
+.DS_Store
+config.json
+stats.json
+private/
+export/
+wrapped.html
